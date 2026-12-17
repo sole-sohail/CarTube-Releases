@@ -1,0 +1,36 @@
+CarTube Terms of Use and Free Use License
+Version 1.0, 17 December 2026
+Copyright © 2026 Sohail Ahmad. All rights reserved in the original CarTube materials.
+
+1. Parked use and acceptance
+
+Use CarTube only while your vehicle is safely and legally parked. A temporary stop in traffic or at a red light does not count. Never watch a video, browse, type or operate CarTube while driving. Stop using CarTube before moving the vehicle. The app cannot detect motion, speed or gear. You are responsible for preventing distraction and following local road safety laws.
+
+Select “I agree” only if you have read and accept these terms. If you disagree, select “Decline & exit” and do not use the application. Each person using a shared device must read and agree to these terms before use. Continued use confirms your agreement. The app records acceptance for this installation and terms version on the device. It cannot establish who is using a shared device.
+
+2. Free use
+
+Sohail Ahmad grants you a nonexclusive, nontransferable, royalty-free license to download, install and run the official, unmodified CarTube application on devices you own or control. You may make copies necessary for installation and backup. You may share the official download link. No payment is required.
+
+3. Restrictions
+
+Except for the permission above, the rights described in section 4 or prior written permission from Sohail Ahmad, you may not copy, modify, adapt, translate, reverse engineer, decompile, disassemble, repackage, re-sign, redistribute, mirror, sublicense, rent, sell or create derivative works of the proprietary CarTube materials. You may not remove ownership notices or use CarTube branding to present another product as an official release. This license grants no right to obtain CarTube’s proprietary source code.
+
+4. Third-party rights and applicable law
+
+This license applies only to the original CarTube materials owned by Sohail Ahmad. Third-party components, including SmartTube, remain under their own licenses. Nothing here limits any rights granted by those licenses or rights that applicable law does not allow the parties to exclude. Third-party licenses prevail for their respective components. See the accompanying NOTICE.txt and license files. Any additional terms offered for CarTube are offered by Sohail Ahmad alone and do not bind any third-party contributor.
+
+You remain responsible for complying with applicable laws and service terms and for obtaining permission to save or use media. This license conveys no rights to third-party media, artwork or trademarks.
+
+5. Data and privacy
+
+CarTube stores the accepted terms version and time locally. This record is not sent to the developer. Playing or searching online connects to services such as YouTube. Those services receive network requests, including the IP address and the content or search terms needed to respond. Signing in and enabling features such as SponsorBlock can send additional requests to the selected services under their policies. Saved media, preferences and recent file references are kept on this device. Clearing app data removes local acceptance and app-managed downloads.
+
+6. Risk, liability and warranty
+
+Use CarTube at your own risk. You are responsible for your choices and for the safe operation of your vehicle. To the extent allowed by applicable law, the developer and contributors disclaim liability for accidents, injuries, damage to property or other losses caused by unsafe use, distraction or misuse. Nothing in these terms excludes or limits any liability or legal remedy that cannot lawfully be excluded or limited.
+
+To the extent permitted by applicable law, Sohail Ahmad and all third-party contributors provide the application and components as is, without warranties or conditions of any kind, express or implied, including title, non-infringement, merchantability and fitness for a particular purpose. To that extent, neither Sohail Ahmad nor any contributor is liable for direct, indirect, incidental, special or consequential damages, including lost profits or data, arising from the application or its use.
+
+For permission requests, visit https://sohailahmad.com
+Official downloads are available at https://github.com/sole-sohail/CarTube-Releases/releases

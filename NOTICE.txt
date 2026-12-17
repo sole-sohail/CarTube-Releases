@@ -1,0 +1,21 @@
+CarTube third-party notices
+
+The CarTube Free Use License in LICENSE.txt applies only to Sohail Ahmad’s own materials. The following third-party software retains its own licenses. The listed filenames are relative to this notice.
+
+SmartTube, MediaServiceCore and SharedModules by yuliskov are distributed with their MIT notices in SmartTube-LICENSE.txt, MediaServiceCore-LICENSE.txt and SharedModules-LICENSE.txt. The DoubleTapPlayerView notice is in third-party/DoubleTapPlayerView-MIT.txt.
+
+The SmartTube ExoPlayer fork, Android support libraries, ChatKit, OkHttp, Retrofit, GlideWebpDecoder, nanojson and Apache Commons IO include software under the Apache License 2.0. See Apache-2.0.txt and third-party/Commons-IO-NOTICE.txt. Additional notices for Glide, WebP, Chromium and V8 are in third-party/Glide.txt, third-party/WebP.txt, third-party/Chromium.txt and third-party/V8.txt.
+
+The J2V8 component is distributed under the Eclipse Public License 1.0 in third-party/J2V8-EPL-1.0.txt. The distributor makes its source available through the pinned upstream module and original project here.
+https://github.com/yuliskov/SharedModules/tree/3ba376dd50714984705314680d9a28a24c06a96d/j2v8
+https://github.com/eclipsesource/J2V8
+
+The following OpenJDK-derived compatibility classes in the upstream modules are covered by GPL version 2 with the Classpath exception. See third-party/GPL-2.0-with-Classpath-exception.txt. The corresponding upstream sources, including copyright and change notices, are available at these exact revisions.
+https://github.com/yuliskov/SmartTube/blob/13de83189501f985bf42560bc6144046f2edaf30/common/src/main/java/com/liskovsoft/smartyoutubetv2/common/proxy/Proxy.java
+https://github.com/yuliskov/SharedModules/blob/3ba376dd50714984705314680d9a28a24c06a96d/commons-io-2.8.0/src/main/java/org/apache/commons/io/mod/Objects.java
+https://github.com/yuliskov/SharedModules/blob/3ba376dd50714984705314680d9a28a24c06a96d/commons-io-2.8.0/src/main/java/org/apache/commons/io/mod/StandardCharsets.java
+
+Inter 500, 700 and 800 are static subsets of Inter by the Inter Project Authors. See fonts/Inter-OFL.txt.
+The CarTube icon was supplied for this project. Video artwork and media remain the property of their respective owners.
+
+For assistance obtaining any of the third-party sources listed above, contact the distributor at https://sohailahmad.com
