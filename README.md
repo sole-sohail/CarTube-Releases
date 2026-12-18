@@ -42,10 +42,12 @@ CarTube runs directly on Android head units and phones with **Android 4.4 (API 1
 
 1. Open [Releases](https://github.com/sole-sohail/CarTube-Releases/releases/latest) and download the file ending in `.apk` under **Assets**. One APK covers both ARM architectures.
 2. Open the APK on the device. If Android asks, allow installation from the app you used to open it.
-3. While safely parked, open CarTube and read the [terms of use and privacy notice](LICENSE.txt). **I agree** opens the app. **Decline & exit** closes it.
+3. While safely parked, open CarTube and select **Read full terms** to review the terms of use and privacy notice before deciding. **I agree** opens the app. **Decline & exit** closes it.
 4. Select a video from Home or Search. You can revisit the agreement under **About CarTube → Safety, terms & privacy**.
 
-**Updating an existing installation** — Install a newer official APK over the previous release to keep your library. A locally signed development build uses a different key. Android blocks upgrades between those builds, and uninstalling erases CarTube downloads and settings.
+**Updating an existing installation**
+
+Install a newer official APK over the previous release to keep your library. A locally signed development build uses a different key. Android blocks upgrades between those builds, and uninstalling erases CarTube downloads and settings.
 
 > [!IMPORTANT]
 > Use CarTube only while safely and legally parked. Stop using it before moving. CarTube cannot detect motion or gear. Acceptance is saved locally for the current terms on this installation. Every person using a shared device must agree before use.

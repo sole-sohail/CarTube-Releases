@@ -22,15 +22,13 @@ This license applies only to the original CarTube materials owned by Sohail Ahma
 
 You remain responsible for complying with applicable laws and service terms and for obtaining permission to save or use media. This license conveys no rights to third-party media, artwork or trademarks.
 
-5. Data and privacy
+5. Data and privacy (summary)
 
 CarTube stores the accepted terms version and time locally. This record is not sent to the developer. Playing or searching online connects to services such as YouTube. Those services receive network requests, including the IP address and the content or search terms needed to respond. Signing in and enabling features such as SponsorBlock can send additional requests to the selected services under their policies. Saved media, preferences and recent file references are kept on this device. Clearing app data removes local acceptance and app-managed downloads.
 
-Optional usage analytics is off by default. Agreeing to the terms alone does not enable it. If you opt in, CarTube sends first use after consent, subsequent opens, feature use and general playback and download error categories to the developer’s Matomo server at analytics.sohailahmad.com. Reports include a random installation ID, CarTube and Android versions, device manufacturer and model, installer category, memory range, CPU architecture, screen resolution, language and connection type. The analytics server receives your IP address. Matomo masks it before storage and uses the masked address for approximate location, which may include country, region and city. CarTube does not send GPS coordinates, VIN, account details, media titles, file names, search text or hardware identifiers to Matomo.
+For the full privacy notice, select “Read full terms” in CarTube before you agree. It explains what information the app uses, what you can choose to share and how to turn sharing off. You can review the notice at any time under About CarTube, then Safety, terms & privacy.
 
-My Vehicle is optional. The selected make, model, year and device type stay on this device unless you enable analytics and separately choose to share them. Edit the profile to stop sharing it or remove the profile in My Vehicle. Disabling analytics also disables vehicle sharing.
-
-You can switch off Usage analytics under About CarTube at any time. This stops future reports and removes the installation ID from this device. It does not erase reports previously received. Enabling analytics again creates a new ID. For privacy questions, contact Sohail Ahmad at https://sohailahmad.com.
+For privacy questions, contact Sohail Ahmad at https://sohailahmad.com.
 
 6. Risk, liability and warranty
 
