@@ -38,7 +38,7 @@ These ten screenshots were captured in CarTube on an Android phone. Select any i
 
 ## Head unit testing
 
-An owner tested a development build on a **GAEI AVNTG2A10 factory head unit running Android 4.4.2** while parked. Playback ran for five minutes on Auto and two minutes with 1080p selected manually. [Read the interim measurements and remaining checks](docs/avntg2a10-playback.md).
+An owner tested two development builds on a **GAEI AVNTG2A10 factory head unit running Android 4.4.2** while parked. Playback ran for five minutes on Auto and two minutes with 1080p selected manually. The right-side player and swipe gestures worked, though volume changes were large. [Read the hardware test report](docs/avntg2a10-playback.md) for measurements, limitations and remaining checks.
 
 ## Install
 
