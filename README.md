@@ -36,6 +36,10 @@ These ten screenshots were captured in CarTube on an Android phone. Select any i
 | **Download progress** | **Parked-use agreement** |
 | [![Two of three downloading in Library with background audio and overall progress](docs/images/progress.png)](docs/images/progress.png) | [![CarTube first-launch terms, with options to review, decline or accept](docs/images/parked.png)](docs/images/parked.png) |
 
+## Head unit testing
+
+An owner tested a development build on a **GAEI AVNTG2A10 factory head unit running Android 4.4.2** while parked. Playback ran for five minutes on Auto and two minutes with 1080p selected manually. [Read the interim measurements and remaining checks](docs/avntg2a10-playback.md).
+
 ## Install
 
 CarTube runs directly on Android head units and phones with **Android 4.4 (API 19) or newer** and a **32-bit or 64-bit ARM** processor. It requires the ability to install APKs on the device. Android Auto projection is unsupported.
